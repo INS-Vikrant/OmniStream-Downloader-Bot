@@ -63,7 +63,7 @@ The bot utilizes a sophisticated **Extraction-Compression-Delivery** pipeline:
 
 ### 2. Clone & Configuration
 ```bash
-git clone https://github.com/vikrantproject/OmniStream-Downloader-Bot
+git clone https://github.com/INS-Vikrant/OmniStream-Downloader-Bot
 cd OmniStream-Downloader-Bot
 ```
 
